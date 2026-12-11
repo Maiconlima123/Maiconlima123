@@ -41,3 +41,7 @@ My pull requests to `frangoteam/FUXA`:
 I post videos about industrial automation and FUXA SCADA on my channel:
 
 - [Maicon Lima — @Maicon-lima123](https://www.youtube.com/@Maicon-lima123)
+
+## LinkedIn
+
+- [Maicon Lima on LinkedIn](https://www.linkedin.com/in/maicon-lima-91aaa817b) — automation, panel building, retrofit and IoT projects, with photos of my work
